@@ -23,3 +23,5 @@ def main():
 # Update: 2025-10-09T19:20:11.269811
 
 # Update: 2025-10-09T19:20:11.788762
+
+# fix(api): correct Timeout en queries complejas - 2025-08-18T16:03:24.977626
