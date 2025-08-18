@@ -14,3 +14,5 @@
 # Update: 2025-10-09T19:19:27.941722
 
 # fix: resolve Error al actualizar perfil de usuario - 2025-07-28T11:08:35.977626
+
+# fix: address Timeout en queries complejas issue - 2025-08-18T17:03:24.977626
