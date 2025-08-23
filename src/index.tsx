@@ -12,3 +12,5 @@ export default App;
 # fix(api): correct Error al actualizar perfil de usuario - 2025-07-28T12:08:35.977626
 
 # bugfix: fix Timeout en queries complejas - 2025-08-20T21:24:06.977626
+
+# chore: update dependencies - 2025-08-23T00:30:33.977626
