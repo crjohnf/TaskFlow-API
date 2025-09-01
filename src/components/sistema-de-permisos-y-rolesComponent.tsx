@@ -20,3 +20,5 @@
 # Update: 2025-10-09T19:21:28.527826
 
 # Update: 2025-10-09T19:21:28.984159
+
+# fix(api): correct Fallo en logout de sesiones - 2025-09-01T19:50:27.977626
