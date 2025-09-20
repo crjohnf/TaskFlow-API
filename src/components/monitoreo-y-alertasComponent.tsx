@@ -18,3 +18,5 @@
 # fix: address Timeout en queries complejas issue - 2025-08-18T17:03:24.977626
 
 # fix(api): correct Error 500 en endpoint de búsqueda - 2025-08-25T11:34:26.977626
+
+# chore: setup api - 2025-09-19T23:52:40.977626
