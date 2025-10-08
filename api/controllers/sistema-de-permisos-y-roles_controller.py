@@ -23,3 +23,5 @@ def main():
 # fix: address Timeout en queries complejas issue - 2025-08-20T21:24:06.977626
 
 # chore: update dependencies - 2025-08-22T19:30:33.977626
+
+# fix(api): correct Error de permisos en API de archivos - 2025-10-07T17:57:31.977626
