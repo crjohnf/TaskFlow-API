@@ -18,3 +18,5 @@ npm install
 ```bash
 docker-compose up
 ```
+
+# Updated documentation
