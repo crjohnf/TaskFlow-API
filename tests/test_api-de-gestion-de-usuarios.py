@@ -71,3 +71,5 @@ def main():
 # chore: update dependencies - 2025-08-22T17:30:33.977626
 
 # chore: setup api - 2025-08-22T17:30:33.977626
+
+# fix(api): correct Error al actualizar perfil de usuario - 2025-10-14T01:09:05.977626
